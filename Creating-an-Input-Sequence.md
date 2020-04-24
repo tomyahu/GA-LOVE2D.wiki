@@ -1,4 +1,4 @@
-In this page it will be explained how to input sequences are created and structured. For now only keyboard inputs are supported by the input sequences.
+In this page it will be explained what are and how input sequences are created and structured. For now only keyboard inputs are supported by the input sequences.
 
 ## Idea of an Input Sequence
 
