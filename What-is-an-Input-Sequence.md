@@ -50,4 +50,4 @@ Now that the idea is expressed the structure comes next. The actual input sequen
 
 Here we use a boolean to check if a key is being pressed or released, *true* means pressed and *false* means released. The keys strings must be the same strings LÖVE2D uses for the `love.keyboard.isDown` function.
 
-This structure is similar to a json file except in json files there can be numbers as keys. This format may change to pure json in the future
+This structure is similar to a json file except in json files there can be numbers as keys. This format may change to pure json in the future.
