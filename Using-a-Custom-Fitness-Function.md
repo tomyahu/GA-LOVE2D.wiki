@@ -1,4 +1,4 @@
-To create a custom fitness function a new file with the fitness function class must be created. That class mas inherit from the default fitness function class which is the following:
+To create a custom fitness function a new file with the fitness function class must be created. That class must inherit from the default fitness function class which is the following:
 
 ```lua
 local class = require("love_ga_wrapper.lib.classes.class")
@@ -48,7 +48,7 @@ The fitness functions used in the software are composed of three methods that ca
 
 #### initAux
 
-This is a method that is run just before the first frame to test and is created to reset the variables that will be used in the computation of the final fitness. It can be used to reset internal accumulators and other variables.
+This is a method that is run just before the first frame tested and is created to set values for the variables that will be used in the computation of the final fitness. It can be used to define initial values internal accumulators and other variables.
 
 #### stepFun
 
@@ -60,7 +60,7 @@ This method returns the final computation of the fitness of an individual and it
 
 ### Lets make a New Fitness Function
 
-In this part we are going to make a new fitness function that will serve as an example. For this lets say that there's a global table called *player* that have their horizontal position in the variable *x*. Lets call the new fitness function *MeanPosFitnessFun* and we will return the mean of the horizontal position of the player during frames to test. (The complete code of this example is at the end of the page).
+In this part we are going to make a new fitness function that will serve as an example. For this lets say that there's a global table called *player* that has an horizontal position variable *x*. Lets call the new fitness function *MeanPosFitnessFun* and we will return the mean of the horizontal position of the player during frames to test. (The complete code of this example is at the end of the page).
 
 First we start from the header of the file:
 
@@ -79,7 +79,7 @@ Here we import the internal implementation of classes the software uses. We also
 local MeanPosFitnessFun = extend(FitnessFun,
 
 function(self)
-	-- This is the constructor
+    -- This is the constructor
     -- We declare a new list to save the horizontal position of the player each frame
     self.h_positions = {}
 end)
@@ -116,7 +116,7 @@ function MeanPosFitnessFun.mainFun(self)
     local acc = 0
 	
     for i = 1, (# self.h_positions) do
-		acc = acc + self.h_positions[i]
+	acc = acc + self.h_positions[i]
     end
     
     return acc / (# self.h_positions)
@@ -131,7 +131,7 @@ return MeanPosFitnessFun
 
 ### How do I use my New Fitness Function?
 
-Save your fitness function file in the directory ``love_ga_wrapper/love_ga_wrapper/fitness_functions``. After that open to edit the ``run_tas.lua`` file in the directory ``love_ga_wrapper/love_ga_wrapper/run``. In line that puts:
+Save your fitness function file in the directory ``love_ga_wrapper/love_ga_wrapper/fitness_functions`` as ``MeanPosFitnessFun.lua``. After that open to edit the ``run_tas.lua`` file in the directory ``love_ga_wrapper/love_ga_wrapper/run.lua``. In the line that puts:
 
 ```lua
 local FitnessFun = require("love_ga_wrapper.fitness_functions.FitnessFun")
@@ -143,7 +143,7 @@ Modify the string so instead of saying ``FitnessFun`` at the end it says the nam
 local FitnessFun = require("love_ga_wrapper.fitness_functions.MeanPosFitnessFun")
 ```
 
-And we are done, next time the genetic algorithm is run the fitness function used will be the one you just declared.
+And we are done, next time the genetic algorithm is run, the fitness function used will be the one you just declared.
 
 ### Complete Example code
 
@@ -158,7 +158,7 @@ local FitnessFun = require("love_ga_wrapper.fitness_functions.FitnessFun")
 local MeanPosFitnessFun = extend(FitnessFun,
 
 function(self)
-	-- This is the constructor
+    -- This is the constructor
     -- We declare a new list to save the horizontal position of the player each frame
     self.h_positions = {}
 end)
