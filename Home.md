@@ -8,7 +8,7 @@ Welcome to the GA-LOVE2D wiki
 
 ## Advanced Uses
 
-* Using a custom fitness function (on the works)
+* [Using a custom fitness function](Using-a-Custom-Fitness-Function)
 * Creating a new type of Gene (on the works)
 * Creating a new type of Individual (on the works)
 * Adding a new Selection Algorithm and others
