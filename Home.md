@@ -7,7 +7,7 @@ Welcome to the GA-LOVE2D wiki
 * [How to run the genetic algorithm](Running-the-Genetic-Algorithm)
 * [Using a custom fitness function](Using-a-Custom-Fitness-Function)
 
-## Advanced Uses
+## Extending the Software
 
 * Creating a new type of Gene (on the works)
 * Creating a new type of Individual (on the works)
